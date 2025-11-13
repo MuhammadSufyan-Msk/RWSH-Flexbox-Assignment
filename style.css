@@ -1,0 +1,141 @@
+/* ==== BASIC RESET ==== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f7fa;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* ==== HEADER ==== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #002b5b;
+    padding: 15px 40px;
+    color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 80px;
+    /* height: 100px; */
+}
+
+.logo h1 {
+    font-size: 1.8em;
+    letter-spacing: 1px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-size: 1em;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #00b4d8;
+}
+
+/* ==== MAIN CONTENT ==== */
+.main-content {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 60px;
+    gap: 30px;
+}
+
+/* ==== LEFT SECTION ==== */
+.left-section {
+    width: 70%;
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.left-section h2 {
+    color: #002b5b;
+    margin-bottom: 20px;
+}
+
+.main-image {
+    width: 100%;
+    max-width: 450px;
+    display: block;
+    margin: 0 auto 10px;
+    
+}
+
+.left-section p {
+    font-size: 1em;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* ==== RIGHT SECTION ==== */
+.right-section {
+    width: 28%;
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.right-section h3 {
+    color: #002b5b;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #00b4d8;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.right-section ul {
+    list-style: none;
+    padding-left: 10px;
+}
+
+.right-section li {
+    background-color: #f0f8ff;
+    margin: 8px 0;
+    padding: 10px 12px;
+    border-left: 4px solid #00b4d8;
+    border-radius: 6px;
+    transition: all 0.3s;
+}
+
+.right-section li:hover {
+    background-color: #dff4ff;
+    transform: translateX(5px);
+}
+
+/* ==== FOOTER ==== */
+.footer {
+    background-color: #002b5b;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+    font-size: 0.9em;
+    letter-spacing: 0.5px;
+}
